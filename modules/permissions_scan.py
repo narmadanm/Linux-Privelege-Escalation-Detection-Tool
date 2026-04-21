@@ -1,6 +1,5 @@
 import subprocess
 
-# Directories to ignore (pseudo filesystems)
 EXCLUDE_PATHS = ["/proc", "/sys", "/dev"]
 
 

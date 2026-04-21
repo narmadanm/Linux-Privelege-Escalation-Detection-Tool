@@ -1,10 +1,9 @@
 import subprocess
 
 
-# Simulated vulnerable kernel patterns (for demo + learning)
 VULNERABLE_KERNELS = [
-    "4.",   # very old kernels
-    "5.4",  # known vulnerable LTS
+    "4.",   
+    "5.4",  
     "5.8",
     "4.15"
 ]
